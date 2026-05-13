@@ -1,0 +1,8 @@
+timestamp,city,country,temperature,feels_like,temp_min,temp_max,humidity,pressure,condition,description,wind_speed,wind_direction,visibility,cloudiness
+2026-05-13T14:37:23.418009,Lahore,PK,42.2,39.2,42.2,42.2,10,998,Clear,Clear sky,1.5,262,10,1
+2026-05-10T18:45:20,Tokyo,JP,19.8,18.9,16.0,22.5,68,1012,Clouds,Scattered clouds,4.2,120,10,45
+2026-05-09T16:45:20,New York,US,22.3,21.0,18.5,24.0,55,1020,Rain,Light rain,7.5,45,8,75
+2026-05-08T14:45:20,Lahore,PK,38.1,39.5,32.0,40.2,38,1001,Clear,Clear sky,6.3,310,10,0
+2026-05-07T10:45:20,London,GB,16.5,15.1,13.2,18.0,65,1018,Clear,Clear sky,3.8,190,10,5
+2026-05-07T00:45:20,Karachi,PK,33.4,36.1,29.5,35.0,78,1007,Haze,Haze,4.1,270,4,20
+2026-05-06T08:45:20,London,GB,14.2,12.8,11.0,16.5,72,1015,Clouds,Overcast clouds,5.2,220,10,90

@@ -184,9 +184,3 @@ pip install matplotlib
 ## 📝 License
 
 MIT License — Free to use and modify.
-
-## Developed By
-
-Muhammad Junaid 
-
-# Real-Time-Currency-Converter-using-API
